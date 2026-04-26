@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+pyarrow
+numpy
+pydantic
+pydantic-settings
+joblib
+python-dotenv
+xgboost==2.0.3

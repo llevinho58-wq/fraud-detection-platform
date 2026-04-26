@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/Administrator/fraud-detection-platform/mlflow/972408693706124770/6ab18a485f5c4f0280cf3d59945e5654/artifacts
+end_time: 1777205643257
+entry_point_name: ''
+experiment_id: '972408693706124770'
+lifecycle_stage: active
+run_id: 6ab18a485f5c4f0280cf3d59945e5654
+run_name: indecisive-kite-854
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777205454387
+status: 4
+tags: []
+user_id: root

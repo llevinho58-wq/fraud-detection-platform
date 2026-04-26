@@ -1,0 +1,23 @@
+artifact_path: file:///mnt/c/Users/Administrator/fraud-detection-platform/mlflow/972408693706124770/models/m-c7871cf79e38460caca7333f65f78290/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.12.3
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.11.0+cu130
+mlflow_version: 3.11.1
+model_id: m-c7871cf79e38460caca7333f65f78290
+model_size_bytes: 70848
+model_uuid: m-c7871cf79e38460caca7333f65f78290
+prompts: null
+run_id: 14a1a0a678aa47bd9cd7220cd80e0994
+utc_time_created: '2026-04-26 12:22:30.029528'
